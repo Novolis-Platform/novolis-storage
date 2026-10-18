@@ -1,3 +1,4 @@
+using DotNet.Testcontainers.Builders;
 using Testcontainers.Azurite;
 
 namespace Novolis.Storage.Unit.Repositories;
@@ -32,7 +33,13 @@ public static class AzuriteTableFixture
             if (IsAvailable)
                 return;
 
-            _container = new AzuriteBuilder("mcr.microsoft.com/azure-storage/azurite:3.35.0").Build();
+            _container = new AzuriteBuilder("mcr.microsoft.com/azure-storage/azurite:3.35.0")
+                .WithWaitStrategy(
+                    Wait.ForUnixContainer()
+                        .UntilInternalTcpPortIsAvailable(10_000)
+                        .UntilInternalTcpPortIsAvailable(10_001)
+                        .UntilInternalTcpPortIsAvailable(10_002))
+                .Build();
             await _container.StartAsync();
             _connectionString = _container.GetConnectionString();
             IsAvailable = true;
