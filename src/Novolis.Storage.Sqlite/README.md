@@ -14,7 +14,7 @@ SQLite-backed `IRepository<T>` provider for Novolis storage abstractions. Regist
 dotnet add package Novolis.Storage.Sqlite
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`). Depends on **Microsoft.Data.Sqlite** and `Novolis.Storage.Abstractions`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`). Depends on **Microsoft.Data.Sqlite** and `Novolis.Storage.Abstractions`.
 
 ## Quick start
 

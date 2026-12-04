@@ -18,7 +18,7 @@ reads, per-instance write coordination, and atomic whole-file replacement.
 dotnet add package Novolis.Storage.Ndjson
 ```
 
-Requires .NET 10 and `Novolis.IO.Ndjson`.
+Requires .NET 11 and `Novolis.IO.Ndjson`.
 
 ## Quick start
 

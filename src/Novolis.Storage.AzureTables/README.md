@@ -14,7 +14,7 @@ Azure Table Storage `IRepository<T>` provider. `Id` is the row key. Queries are 
 dotnet add package Novolis.Storage.AzureTables
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download) (`net10.0`). Depends on **Azure.Data.Tables** and `Novolis.Storage.Abstractions`.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download) (`net11.0`). Depends on **Azure.Data.Tables** and `Novolis.Storage.Abstractions`.
 
 ## Quick start
 

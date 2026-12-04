@@ -16,8 +16,8 @@ or Index dependency; it provides only named blob persistence.
 dotnet add package Novolis.Storage.AzureBlob
 ```
 
-**Prerequisites:** [.NET 10 SDK](https://dotnet.microsoft.com/download)
-(`net10.0`) and an Azure Blob Storage account or Azurite.
+**Prerequisites:** [.NET 11 SDK](https://dotnet.microsoft.com/download)
+(`net11.0`) and an Azure Blob Storage account or Azurite.
 
 ## Quick start
 
