@@ -14,7 +14,7 @@
       "novolis.storage.query": {
         "type": "Project",
         "dependencies": {
-          "Novolis.Storage.Abstractions": "[2027.0.0.1, )"
+          "Novolis.Storage.Abstractions": "[2027.0.1.1, )"
         }
       }
     }
