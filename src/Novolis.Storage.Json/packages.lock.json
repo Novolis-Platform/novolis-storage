@@ -8,53 +8,10 @@
         "resolved": "11.0.0",
         "contentHash": "a2c4Kp55miXT6G+DSb75pczXQJHgNMzPyZEyMxrrKxuQrgvctcDWJWD9fVe/uGbQdu4Z0c3B7AVKp1DXmD64nQ=="
       },
-      "Microsoft.SourceLink.GitHub": {
-        "type": "Direct",
-        "requested": "[11.0.100, )",
-        "resolved": "11.0.100",
-        "contentHash": "aBHHGAxLog2OC1nbXyCFyfy1lG9qwYO/COBPc/5cJEqbXpiznmz+wxLU+TVrI+2LzQYFSKpn7pk+RHtx9eHe9w==",
-        "dependencies": {
-          "Microsoft.Build.Tasks.Git": "11.0.100",
-          "Microsoft.SourceLink.Common": "11.0.100",
-          "System.IO.Hashing": "11.0.0"
-        }
-      },
-      "Novolis.IO.Workspace": {
-        "type": "Direct",
-        "requested": "[2027.0.*, )",
-        "resolved": "2027.0.1.83",
-        "contentHash": "hqX9aLXuBrFMglLHnp+TRc+kampC5aPnIy120VD2kaopw5wpAV2VbIPkwo0pGPozIU25x1rFV4/TlCLE90zUlg==",
-        "dependencies": {
-          "Microsoft.Extensions.FileProviders.Physical": "11.0.0",
-          "Novolis.IO.Workspace.Abstractions": "2027.0.1.83",
-          "System.IO.Abstractions": "22.3.0"
-        }
-      },
-      "Microsoft.Build.Tasks.Git": {
-        "type": "Transitive",
-        "resolved": "11.0.100",
-        "contentHash": "juE7HH7MfWolKodshqdxaJjFK3A4wp/UqMN69sVtBBU2hT2Bs1vwjAy0dwdsIUFlff0jEOqT7qcXQiD8l3+z3A==",
-        "dependencies": {
-          "System.IO.Hashing": "11.0.0"
-        }
-      },
       "Microsoft.Extensions.FileSystemGlobbing": {
         "type": "Transitive",
         "resolved": "11.0.0",
         "contentHash": "Ycwu/y22NK/ZyJpaFRJc4FB88mjOnsttk2AVHaKgEeShq0vodXZ4FJErpMM2Jju3r3t/2VYWrcHuIxj3ZT/aow=="
-      },
-      "Microsoft.SourceLink.Common": {
-        "type": "Transitive",
-        "resolved": "11.0.100",
-        "contentHash": "7BbbX7EWxjEEU1Evc5hPF7aoncC/qq0avTgyUQN7fXXexWbfy4PgDFd35U90wdomwBGkn1zaYTW7kdwxiVdtnQ=="
-      },
-      "Novolis.IO.Workspace.Abstractions": {
-        "type": "Transitive",
-        "resolved": "2027.0.1.83",
-        "contentHash": "RBuJ7gPSse4MD1Y2wbImRVCYUEqcHmWHHLeLyY4T4oeQxGh85L3owj0sCxNDKFU9+HQlr5EL8M3FmeY/Ub5QJA==",
-        "dependencies": {
-          "System.IO.Abstractions": "22.3.0"
-        }
       },
       "System.IO.Abstractions": {
         "type": "Transitive",
@@ -64,11 +21,6 @@
           "TestableIO.System.IO.Abstractions": "22.3.0",
           "TestableIO.System.IO.Abstractions.Wrappers": "22.3.0"
         }
-      },
-      "System.IO.Hashing": {
-        "type": "Transitive",
-        "resolved": "11.0.0",
-        "contentHash": "U+Bv2qCYt6eONi+arSP0QIp4uTO6os6uceBsqiAwruZ+Wo2HrRhO/0tj38M9URJtS+4DhAtT3ka2TGNFYsnhyQ=="
       },
       "TestableIO.System.IO.Abstractions": {
         "type": "Transitive",
@@ -90,6 +42,20 @@
         "type": "Transitive",
         "resolved": "10.4.0",
         "contentHash": "7G5NzIjs7544Dit0uuvYOOAzD8E4alQS2ENPGT3HV1Ks/1r55O7X4d9g6L273n70IDkgqNdBCmrkWxJLn0xCZA=="
+      },
+      "novolis.io.workspace": {
+        "type": "Project",
+        "dependencies": {
+          "Microsoft.Extensions.FileProviders.Physical": "[11.0.0, )",
+          "Novolis.IO.Workspace.Abstractions": "[1.0.0, )",
+          "System.IO.Abstractions": "[22.3.0, )"
+        }
+      },
+      "novolis.io.workspace.abstractions": {
+        "type": "Project",
+        "dependencies": {
+          "System.IO.Abstractions": "[22.3.0, )"
+        }
       },
       "novolis.storage.abstractions": {
         "type": "Project"
